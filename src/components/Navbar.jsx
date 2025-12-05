@@ -8,7 +8,7 @@ const Navbar = () => {
         <nav>
             <div>
                 <img src="/images/logo.svg" alt="logo" />
-                <p className="font-bold">Kaoru Yume 「香る夢」</p>
+                <p className="font-bold">KaoruYume 「香る夢」</p>
 
                 <ul>
                     {
